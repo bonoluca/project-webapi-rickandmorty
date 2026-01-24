@@ -78,7 +78,7 @@ elif vraag_welke_info == "locaties":
 elif vraag_welke_info == "episodes":
 
     while True:
-        welkeP_season =  input("naar welk season wil je gaan , je hebt er 6  :").upper()
+        welkeP_season =  input("naar welk season wil je gaan , je hebt er 5  :").upper()
 
         if "S" not in welkeP_season :
             welkeP_season = "S" + welkeP_season 
@@ -96,7 +96,7 @@ elif vraag_welke_info == "episodes":
             print("data van episode's is gedumpt ")
 
             if "error" in episode_response_json :
-                print("dit kan ik niet lezen probeer iets lijk dit :S01 je kan tot en met S06")
+                print("dit kan ik niet lezen probeer iets lijk dit :S01 je kan tot en met S05")
                 continue
 
         for info_ep in episode_response_json["results"]:
