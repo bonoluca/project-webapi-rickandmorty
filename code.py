@@ -1,4 +1,4 @@
-import requests , json , random
+import requests , json 
 
 vraag_welke_info = input("over wat wil je meer info hebben de characters de locaties of de episodes :").lower()
 
@@ -135,6 +135,3 @@ elif vraag_welke_info == "episodes":
             print("created :",info1ep["created"])
 else :
     print("je hebt foute info gegeven kies een van deze 3 de characters de locaties of de episodes ")
-
-
-
